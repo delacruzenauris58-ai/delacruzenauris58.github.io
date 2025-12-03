@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<section id="servicios" class="section">
+        <h2>Servicios</h2>
+
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <img src="imagen/original.webp" alt="Repuestos originales"width 100"><h5>Repuestos originales</h5>
+                <h3>Venta de Repuestos</h3>
+                <p>Disponemos de repuestos originales y genéricos para todo tipo de vehículos.</p>
+            </div>
+
+            <div class="servicio-card">
+                <img src="imagen/bobina.jpg" alt="Asesoría"width="150"
+
+                <img src="imagen/Imagen de WhatsApp 2025-11-26 a las 18.23.25_9bf2e378.jpg" alt="Asesoría">
+
+                <h3>Asesoría Técnica</h3>
+                <p>Te ayudamos a encontrar el repuesto adecuado para tu modelo.</p>
+            </div>
+
+            <div class="servicio-card">
+                <img src="imagen/download.jpeg" alt="Instalación">
+                <h3>Instalación y Montaje</h3>
+                <p>Servicio profesional para instalar todas tus piezas y accesorios.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <title>Catálogo Los Hermanos</title>
+    
+</head>
+<body>
+
+    <h1 class="titulo">Catálogo de Piezas de Repuesto - Los Hermanos</h1>
+
+    <div class="catalogo">
+
+        <div class="panel">
+            <button class="accordion"> Motor y Componentes</button>
+            <div class="panel-content">
+                <ul>
+                    <li><strong>Motor Vortex X200</strong>  Color Rojo Fuego</li>
+                    <li><strong>Bujía TurboSpark</strong> Azul Eléctrico</li>
+                    <li><strong>Filtro de Aire UltraClean</strong> Verde Neón</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="panel">
+            <button class="accordion"> Sistema Eléctrico</button>
+            <div class="panel-content">
+                <ul>
+                    <li><strong>Batería PowerMax</strong> Amarillo Impacto</li>
+                    <li><strong>Alternador ElectroPro</strong> Morado Titanium</li>
+                    <li><strong>Juego de Fusibles ColorFlash</strong>  Multicolor</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="panel">
+            <button class="accordion">🛞 Suspensión y Frenos</button>
+            <div class="panel-content">
+                <ul>
+                    <li><strong>Amortiguador ShockMaster</strong>  Rojo Neón</li>
+                    <li><strong>Discos de Freno SteelBlade</strong>  Gris Metálico</li>
+                    <li><strong>Pastillas BrakeFlash</strong>  Naranja Intensidad</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const acc = document.getElementsByClassName("accordion");
+        for (let i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                const panel = this.nextElementSibling;
+                if (panel.style.maxHeight) {
+                    panel.style.maxHeight = null;
+                } else {
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+    
